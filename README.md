@@ -55,7 +55,7 @@ One-time setup: in Cloudflare, create a Worker from this GitHub repository (Work
 
 ## Domain and search
 
-For now the site is a preview for PI at its workers.dev address only (Cloudflare shows it under Workers & Pages → professional-instruments). It has no custom domain; it came off rjmarston.com in December 2026. airbearings.com still runs on Google Sites, so the preview is kept out of search:
+For now the site is a preview for PI at its workers.dev address only: **https://professional-instruments.rjmarston4.workers.dev**. It has no custom domain; it came off rjmarston.com in December 2026. airbearings.com still runs on Google Sites, so the preview is kept out of search:
 
 - Every page carries `<meta name="robots" content="noindex, nofollow">`.
 - Cloudflare sends `X-Robots-Tag: noindex, nofollow` with every file, images included (a `_headers` file written at build).
