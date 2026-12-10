@@ -34,7 +34,7 @@ const {
   mainClass,
 } = Astro.props;
 
-// Anywhere but airbearings.com (the rjmarston.com preview, workers.dev, branch previews), keep every page out of search.
+// Anywhere but airbearings.com (the workers.dev preview and branch previews), keep every page out of search.
 const preview = !Astro.site?.hostname.endsWith('airbearings.com');
 const pageTitle = fullTitle ?? (title ? `${title} | ${site.shortName}` : `Air bearing spindles and slides | ${site.shortName}`);
 const shareTitle = pageTitle.split(' | ')[0];
