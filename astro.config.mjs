@@ -7,9 +7,7 @@ import sitemap from '@astrojs/sitemap';
 // While it's a preview for PI at its workers.dev address, every page tells search engines not to index it,
 // because airbearings.com is still live. At launch, change this to 'https://www.airbearings.com':
 // the noindex tags and header come off and the sitemap comes back.
-// TODO: set this to the preview's workers.dev address (shown in Cloudflare under Workers & Pages →
-// professional-instruments). rjmarston.com no longer serves the site, so canonical URLs and share images point nowhere until then.
-const SITE_URL = 'https://rjmarston.com';
+const SITE_URL = 'https://professional-instruments.rjmarston4.workers.dev';
 const PREVIEW = !SITE_URL.includes('airbearings.com');
 
 // Preview only: Cloudflare sends "X-Robots-Tag: noindex" with every file it serves, images included.
