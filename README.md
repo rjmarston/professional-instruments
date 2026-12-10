@@ -55,19 +55,17 @@ One-time setup: in Cloudflare, create a Worker from this GitHub repository (Work
 
 ## Domain and search
 
-For now the site is a preview for PI at **https://rjmarston.com** (and www), set in `wrangler.jsonc` and `astro.config.mjs`. airbearings.com still runs on Google Sites, so the preview is kept out of search:
+For now the site is a preview for PI at its workers.dev address only (Cloudflare shows it under Workers & Pages → professional-instruments). It has no custom domain; it came off rjmarston.com in December 2026. airbearings.com still runs on Google Sites, so the preview is kept out of search:
 
 - Every page carries `<meta name="robots" content="noindex, nofollow">`.
 - Cloudflare sends `X-Robots-Tag: noindex, nofollow` with every file, images included (a `_headers` file written at build).
 - `robots.txt` lets crawlers in, so they can see the noindex, and there's no sitemap.
-- Canonical URLs and share cards point at rjmarston.com, so links sent to PI preview properly. The company's structured data still names airbearings.com.
-
-rjmarston.com has to be in the same Cloudflare account for the custom domains to attach. If it already has DNS records for the apex or www, remove them first.
+- Canonical URLs and share cards point at `SITE_URL` in `astro.config.mjs`, so links sent to PI preview properly. The company's structured data still names airbearings.com.
 
 ### At launch
 
 1. In `astro.config.mjs`, set `SITE_URL` to `https://www.airbearings.com`. That alone removes the noindex tags and header and brings back the sitemap.
-2. In `wrangler.jsonc`, swap the rjmarston.com routes for airbearings.com and www.airbearings.com (after moving airbearings.com's DNS to Cloudflare).
+2. In `wrangler.jsonc`, add airbearings.com and www.airbearings.com as custom domains (uncomment the `routes` block). Move airbearings.com's DNS to this Cloudflare account first, and remove any existing DNS records for the apex and www.
 3. Redirect the old Google Sites URLs and shared PDF links to their new homes (the content inventory lists every old URL). The old product URLs are already in `public/_redirects`; add the rest there.
 
 ## Not done yet

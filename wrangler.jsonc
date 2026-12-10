@@ -2,13 +2,13 @@
 {
   "name": "professional-instruments",
   "compatibility_date": "2026-10-01",
-  // For now the site is a preview for PI on rjmarston.com (kept out of search; see astro.config.mjs).
-  // Both are added as Cloudflare custom domains on deploy, so rjmarston.com must be in the same Cloudflare account.
-  // At launch, swap these for airbearings.com and www.airbearings.com.
-  "routes": [
-    { "pattern": "rjmarston.com", "custom_domain": true },
-    { "pattern": "www.rjmarston.com", "custom_domain": true }
-  ],
+  // For now the site is a preview for PI at its workers.dev address only, with no custom domain
+  // (kept out of search; see astro.config.mjs). It came off rjmarston.com in December 2026.
+  // At launch, add airbearings.com and www.airbearings.com as custom domains here:
+  //   "routes": [
+  //     { "pattern": "airbearings.com", "custom_domain": true },
+  //     { "pattern": "www.airbearings.com", "custom_domain": true }
+  //   ],
   // Keep the workers.dev address, and a preview link for every branch.
   "workers_dev": true,
   "preview_urls": true,

@@ -12,7 +12,7 @@ This is the airbearings.com site for Professional Instruments Company (Astro, ho
 
 ## Preview
 
-The site is a preview on rjmarston.com while airbearings.com is live. Anywhere but airbearings.com, every page is noindexed (see `astro.config.mjs` and the README). Don't remove that until launch.
+The site is a preview at its workers.dev address while airbearings.com is live. It no longer runs on rjmarston.com. Anywhere but airbearings.com, every page is noindexed (see `astro.config.mjs` and the README). Don't remove that until launch.
 
 ## Content rules
 
